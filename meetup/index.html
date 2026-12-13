@@ -126,6 +126,11 @@
   #cam .watch{font-style:normal;--ec:var(--pink);display:inline-block;margin-left:8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--ec)}
   @media(max-width:760px){#cam .epgrid{grid-template-columns:1fr;gap:18px}#cam .vid{order:2;max-width:320px}}
 
+  /* next meetup */
+  #cam .next .poster{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;border:3px solid var(--ec);box-shadow:0 16px 36px rgba(29,27,38,.22)}
+  #cam .next .go{display:inline-block;margin-top:8px;background:var(--grad);color:#fff;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;box-shadow:0 6px 20px rgba(109,63,209,.3)}
+  #cam .next .go:hover{filter:brightness(1.08)}
+
   /* galleries */
   #cam .bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:170px;grid-auto-flow:dense;gap:8px;margin:20px 0 6px}
   #cam .bento a{position:relative;overflow:hidden;border-radius:8px;background:var(--paper-2);cursor:zoom-in}
@@ -210,27 +215,52 @@
   <div class="wrap">
     <div class="eyebrow">Contents</div>
     <ol>
-      <li><a href="#format"><span>1</span>The format</a></li>
-      <li><a href="#run"><span>2</span>Run of the evening</a></li>
-      <li><a href="#episodes"><span>3</span>Episodes</a>
+      <li><a href="#next"><span>1</span>Next meetup — Thu 17 Dec 2026: Love, Money &amp; Machines</a></li>
+      <li><a href="#format"><span>2</span>The format</a></li>
+      <li><a href="#run"><span>3</span>Run of the evening</a></li>
+      <li><a href="#episodes"><span>4</span>Episodes</a>
         <ol>
-          <li><a href="#ep-2026-11-19"><span>3.1</span>19 Nov 2026 — AI and Robots in China</a></li>
-          <li><a href="#ep-2026-11-03"><span>3.2</span>3 Nov 2026 — Typeback and the Anthropic IPO</a></li>
-          <li><a href="#ep-2026-10-22"><span>3.3</span>22 Oct 2026 — Rice &amp; Robots and Business Brain</a></li>
-          <li><a href="#ep-2026-10-08"><span>3.4</span>8 Oct 2026 — Grokbot and Jeeves</a></li>
-          <li><a href="#ep-2026-09-24"><span>3.5</span>24 Sep 2026 — What eleven agents cost</a></li>
-          <li><a href="#ep-2026-07-23"><span>3.6</span>23 Jul 2026 — Miranesia &amp; Hermes</a></li>
+          <li><a href="#ep-2026-11-19"><span>4.1</span>19 Nov 2026 — AI and Robots in China</a></li>
+          <li><a href="#ep-2026-11-03"><span>4.2</span>3 Nov 2026 — Typeback and the Anthropic IPO</a></li>
+          <li><a href="#ep-2026-10-22"><span>4.3</span>22 Oct 2026 — Rice &amp; Robots and Business Brain</a></li>
+          <li><a href="#ep-2026-10-08"><span>4.4</span>8 Oct 2026 — Grokbot and Jeeves</a></li>
+          <li><a href="#ep-2026-09-24"><span>4.5</span>24 Sep 2026 — What eleven agents cost</a></li>
+          <li><a href="#ep-2026-07-23"><span>4.6</span>23 Jul 2026 — Miranesia &amp; Hermes</a></li>
         </ol>
       </li>
-      <li><a href="#present"><span>4</span>Present at the next one</a></li>
+      <li><a href="#present"><span>5</span>Present at the next one</a></li>
     </ol>
   </div>
 </nav>
 
-<!-- 1 FORMAT -->
+<!-- 1 NEXT MEETUP -->
+<section class="sec next" id="next">
+  <div class="wrap">
+    <div class="eyebrow">1 · Next meetup</div>
+    <article class="ep e3" style="padding-top:4px;border-top:0">
+      <div class="date">Thursday 17 December 2026 · Tropical Nomad · doors 6:30</div>
+      <div class="epgrid">
+        <figure class="vid"><a href="programme-2026-12-17.html"><img class="poster" src="meetup-2026-12-17-poster.jpg" alt="Canggu AI Meetup poster: Love, Money &amp; Machines, Thursday 17 December, Tropical Nomad" loading="lazy"></a></figure>
+        <div class="epcopy">
+          <h3>Love, Money &amp; Machines</h3>
+          <p>Two short talks, then the Hotseat.</p>
+          <ul>
+            <li><b>Carole C. Favre</b> (Deep Talks host, men's coach, author of <i>AI and RELATIONSHIPS</i>): Is AI helping you love better, or helping you avoid the work? What the research says about AI for dating, emotional support and therapy, tested live on screen.</li>
+            <li><b>Tobias Roediger</b> (Conversio): "Would I invest in me?" Peter Lynch's checklist applied to his own AI company, weak spots included, with Conversio running live.</li>
+            <li><b>The Hotseat 🔥</b>: bring something you're stuck on and the room helps you work out what to do next.</li>
+          </ul>
+          <a class="go" href="programme-2026-12-17.html">See the full programme →</a>
+        </div>
+      </div>
+    </article>
+    <a class="totop" href="#top">↑ Return to Top</a>
+  </div>
+</section>
+
+<!-- 2 FORMAT -->
 <section class="sec" id="format">
   <div class="wrap">
-    <div class="eyebrow">1 · The format</div>
+    <div class="eyebrow">2 · The format</div>
     <div class="fmt">
       <div>
         <h2>Interesting presentations, and the chance to actually meet each other.</h2>
@@ -251,7 +281,7 @@
 <!-- 2 RUN OF SHOW -->
 <section class="sec" id="run">
   <div class="wrap">
-    <div class="eyebrow">2 · Run of the evening</div>
+    <div class="eyebrow">3 · Run of the evening</div>
     <h2>45 minutes, to the minute</h2>
     <div class="bar" aria-hidden="true">
       <i class="c-h" style="flex:2"></i><i class="c-v" style="flex:1"></i><i class="c-b1" style="flex:7"></i><i class="c-b1q" style="flex:7"></i><i class="c-v" style="flex:1"></i><i class="c-b2" style="flex:7"></i><i class="c-b2q" style="flex:7"></i><i class="c-hs" style="flex:10"></i><i class="c-h" style="flex:1"></i>
@@ -275,11 +305,11 @@
 <!-- 3 EPISODES -->
 <section class="sec" id="episodes">
   <div class="wrap">
-    <div class="eyebrow">3 · Episodes</div>
+    <div class="eyebrow">4 · Episodes</div>
     <h2>What has been shown so far</h2>
 
     <article class="ep e6" id="ep-2026-11-19">
-      <div class="date">3.1 · 19 November 2026 · Episode 6</div>
+      <div class="date">4.1 · 19 November 2026 · Episode 6</div>
       <div class="epgrid">
         <figure class="vid">
           <video controls playsinline preload="none" poster="meetup-2026-11-19-poster.jpg"><source src="meetup-2026-11-19-ai-robots-china.mp4" type="video/mp4"></video>
@@ -300,7 +330,7 @@
     </article>
 
     <article class="ep e5" id="ep-2026-11-03">
-      <div class="date">3.2 · 3 November 2026 · Episode 5</div>
+      <div class="date">4.2 · 3 November 2026 · Episode 5</div>
       <div class="epgrid">
         <figure class="vid">
           <video controls playsinline preload="none" poster="meetup-2026-11-03-poster.jpg"><source src="meetup-2026-11-03-typeback-anthropic-ipo.mp4" type="video/mp4"></video>
@@ -321,7 +351,7 @@
     </article>
 
     <article class="ep e4" id="ep-2026-10-22">
-      <div class="date">3.3 · 22 October 2026 · Episode 4</div>
+      <div class="date">4.3 · 22 October 2026 · Episode 4</div>
       <div class="epgrid">
         <figure class="vid">
           <video controls playsinline preload="none" poster="meetup-2026-10-22-poster.jpg"><source src="meetup-2026-10-22.mp4" type="video/mp4"></video>
@@ -341,7 +371,7 @@
     </article>
 
     <article class="ep e3" id="ep-2026-10-08">
-      <div class="date">3.4 · 8 October 2026 · Episode 3</div>
+      <div class="date">4.4 · 8 October 2026 · Episode 3</div>
       <div class="epgrid">
         <figure class="vid">
           <video controls playsinline preload="none" poster="meetup-2026-10-08-poster.jpg"><source src="meetup-2026-10-08-grokbot-jeeves.mp4" type="video/mp4"></video>
@@ -366,7 +396,7 @@
     </article>
 
     <article class="ep e2" id="ep-2026-09-24">
-      <div class="date">3.5 · 24 September 2026 · Episode 2</div>
+      <div class="date">4.5 · 24 September 2026 · Episode 2</div>
       <h3>What eleven agents actually cost</h3>
       <p>Nick opened the books on running a small firm on agents — a planned monthly allowance gone in a day, the "38 agents" that were really 11, and the key-person question investors ask. Chris Wijnia (Chief Innovation Officer, Agio Digital) took the technical questions.</p>
       <ul>
@@ -380,7 +410,7 @@
     </article>
 
     <article class="ep e1" id="ep-2026-07-23">
-      <div class="date">3.6 · 23 July 2026 · Episode 1</div>
+      <div class="date">4.6 · 23 July 2026 · Episode 1</div>
       <h3>Miranesia &amp; Hermes</h3>
       <p><strong>Frederic Bazin</strong> — Miranesia, a daily-updated feed of everything on in Bali for the next 30 days, vibe-coded in 12 hours; LLMs discover the sources, clean the copy and write the code. <strong>Marcel J Reinosa</strong> — running a multi-million-dollar construction enterprise on Nous Research's Hermes agent: planning, estimates, operations.</p>
       <div class="links"><a href="https://miranesia.com">miranesia.com →</a></div>
@@ -393,7 +423,7 @@
 <!-- 4 PRESENT -->
 <section class="sec present" id="present">
   <div class="wrap">
-    <div class="eyebrow">4 · Present</div>
+    <div class="eyebrow">5 · Present</div>
     <h2>Have something that runs?</h2>
     <p>One rule: demo a working product or code, live. Seven minutes, seven minutes of questions. Tell us what you'd show and we'll find you a slot.</p>
     <p class="sent" id="sent">Thanks — your proposal is in. We'll be in touch.</p>
